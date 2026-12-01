@@ -1,0 +1,33 @@
+DIROSSI — sitio web (versión de muestra v1.0)
+==============================================
+
+Cómo verlo: abrir index.html en un navegador o subir la carpeta completa al hosting
+(index.html + carpetas img/ y video/). No necesita instalación ni base de datos.
+
+Lo que hay que completar (todo dentro de index.html):
+
+1. NÚMERO DE WHATSAPP
+   Buscar:  const WHATSAPP = '';
+   Poner el número con código de país, sin + ni espacios. Ej: const WHATSAPP = '595981123456';
+   Todos los botones (flotante, hero, asesoría, turnos y "Mi selección") usan ese número.
+
+2. VESTIDOS DEL CARRUSEL
+   Buscar:  const LOOKS = [
+   Cada vestido tiene: slug, nombre, descripción (es/en), accesorio (es/en) y la posición de los 3 puntos.
+   Las imágenes van en img/ con estos nombres (N = número del vestido):
+     lookN.webp         figura recortada sin fondo, 720x1280, pies al borde inferior
+     lookN-front.webp   vista de frente   (miniatura del vestido)
+     lookN-detail.webp  primer plano      (miniatura de accesorios)
+     lookN-back.webp    vista de espalda  (miniatura del ajuste)
+
+3. VIDEO DE ASESORÍA
+   Reemplazar video/asesoria.mp4 por otro con el mismo nombre (vertical 4:5, sin sonido, liviano).
+
+4. PRENSA Y CASOS DE ÉXITO
+   Prensa: img/press-zeta-portada.webp y img/press-zeta-nota.webp.
+   Casos de éxito: los recuadros con borde punteado se reemplazan por fotos reales de clientas
+   (con su autorización).
+
+Textos en español e inglés: objeto STR dentro de index.html (es: / en:).
+
+Sitio creado por VDNconsulting by Cesar Notario · v1.0
