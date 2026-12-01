@@ -6,10 +6,9 @@ Cómo verlo: abrir index.html en un navegador o subir la carpeta completa al hos
 
 Lo que hay que completar (todo dentro de index.html):
 
-1. NÚMERO DE WHATSAPP
-   Buscar:  const WHATSAPP = '';
-   Poner el número con código de país, sin + ni espacios. Ej: const WHATSAPP = '595981123456';
-   Todos los botones (flotante, hero, asesoría, turnos y "Mi selección") usan ese número.
+1. NÚMERO DE WHATSAPP (ya cargado: +595 981 159 317)
+   Para cambiarlo, buscar:  const WHATSAPP = '595981159317';
+   Todos los botones (flotante, menú, hero, asesoría, turnos y "Mi selección") usan ese número.
 
 2. VESTIDOS DEL CARRUSEL
    Buscar:  const LOOKS = [
@@ -27,6 +26,9 @@ Lo que hay que completar (todo dentro de index.html):
    Prensa: img/press-zeta-portada.webp y img/press-zeta-nota.webp.
    Casos de éxito: los recuadros con borde punteado se reemplazan por fotos reales de clientas
    (con su autorización).
+
+Logo: img/logo/ (león, palabra DIROSSI y logo completo). Íconos de pestaña: favicon.ico e img/icons/.
+Bienvenida (león que se dibuja): aparece una vez por visita al entrar al inicio.
 
 Textos en español e inglés: objeto STR dentro de index.html (es: / en:).
 
